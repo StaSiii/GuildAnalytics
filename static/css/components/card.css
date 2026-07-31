@@ -1,0 +1,56 @@
+/* ============================================================
+   Card
+   ============================================================ */
+
+.ga-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    background: var(--ga-color-surface);
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-lg);
+
+    overflow: hidden;
+
+    transition:
+        border-color .18s ease,
+        box-shadow .18s ease,
+        transform .18s ease;
+
+}
+
+.ga-card-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: var(--ga-spacing-5);
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+    font-weight: 600;
+
+}
+
+.ga-card-body {
+
+    padding: var(--ga-spacing-5);
+
+    flex: 1;
+
+}
+
+.ga-card-footer {
+
+    padding: var(--ga-spacing-4) var(--ga-spacing-5);
+
+    border-top: 1px solid var(--ga-color-border);
+
+}

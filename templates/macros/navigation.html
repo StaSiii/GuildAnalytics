@@ -1,0 +1,89 @@
+<!-- ==========================================================
+     Sidebar
+     ========================================================== -->
+
+<div class="ga-sidebar-brand">
+
+    <a
+        class="ga-sidebar-brand-link"
+        href="{{ url_for('dashboard') }}">
+
+        <span class="ga-sidebar-brand-logo">
+
+            {% include "icons/logo.svg" %}
+
+        </span>
+
+        <span class="ga-sidebar-brand-text">
+
+            <span class="ga-sidebar-brand-name">
+
+                {{ ui.name }}
+
+            </span>
+
+            <span class="ga-sidebar-brand-version">
+
+                v{{ ui.version }}
+
+            </span>
+
+        </span>
+
+    </a>
+
+</div>
+
+
+<!-- ==========================================================
+     Navigation
+     ========================================================== -->
+
+<nav class="ga-sidebar-nav">
+
+    {% for item in ui.sidebar %}
+
+    <a
+
+        href="{{ url_for(item.endpoint) }}"
+
+        class="ga-sidebar-item"
+
+        {% if request.endpoint == item.endpoint %}
+        data-state="active"
+        {% endif %}
+
+        data-hover="highlight">
+
+        <span class="ga-sidebar-item-icon">
+
+            {% include "icons/" ~ item.icon ~ ".svg" %}
+
+        </span>
+
+        <span class="ga-sidebar-item-label">
+
+            {{ item.title }}
+
+        </span>
+
+    </a>
+
+    {% endfor %}
+
+</nav>
+
+
+<!-- ==========================================================
+     Footer
+     ========================================================== -->
+
+<div class="ga-sidebar-footer">
+
+    <div class="ga-sidebar-footer-text">
+
+        Guild Analytics
+
+    </div>
+
+</div>

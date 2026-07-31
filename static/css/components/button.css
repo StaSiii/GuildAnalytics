@@ -1,0 +1,73 @@
+/* ============================================================
+   Buttons
+   ============================================================ */
+
+.ga-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: .5rem;
+
+    min-height: 40px;
+
+    padding: 0 var(--ga-spacing-4);
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    background: var(--ga-color-surface);
+
+    color: inherit;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition:
+        background .15s ease,
+        border-color .15s ease,
+        color .15s ease,
+        transform .15s ease;
+
+}
+
+.ga-btn-primary {
+
+    background: var(--ga-color-primary);
+
+    color: var(--ga-color-on-primary);
+
+    border-color: transparent;
+
+}
+
+.ga-btn-secondary {
+
+    background: transparent;
+
+}
+
+.ga-btn-danger {
+
+    background: var(--ga-color-danger);
+
+    color: #fff;
+
+    border-color: transparent;
+
+}
+
+.ga-btn-icon {
+
+    width: 40px;
+
+    height: 40px;
+
+    padding: 0;
+
+}

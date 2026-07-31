@@ -1,0 +1,269 @@
+/* ============================================================
+   Guild Analytics
+   Modal Component
+   ============================================================ */
+
+
+/* ============================================================
+   Overlay
+   ============================================================ */
+
+.ga-modal-overlay {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: var(--ga-spacing-6);
+
+    background: rgba(0, 0, 0, .65);
+
+    z-index: 1000;
+
+}
+
+
+/* ============================================================
+   Modal
+   ============================================================ */
+
+.ga-modal {
+
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+
+    max-width: 640px;
+
+    max-height: calc(100vh - 4rem);
+
+    overflow: hidden;
+
+    background: var(--ga-color-surface);
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-lg);
+
+}
+
+
+/* ============================================================
+   Sizes
+   ============================================================ */
+
+.ga-modal-small {
+
+    max-width: 420px;
+
+}
+
+.ga-modal-large {
+
+    max-width: 900px;
+
+}
+
+.ga-modal-full {
+
+    max-width: 1200px;
+
+}
+
+
+/* ============================================================
+   Header
+   ============================================================ */
+
+.ga-modal-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--ga-spacing-4);
+
+    min-height: 64px;
+
+    padding: 0 var(--ga-spacing-5);
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+}
+
+
+.ga-modal-title {
+
+    font-size: 1rem;
+
+    font-weight: 600;
+
+}
+
+
+/* ============================================================
+   Close Button
+   ============================================================ */
+
+.ga-modal-close {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 36px;
+
+    height: 36px;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: inherit;
+
+    cursor: pointer;
+
+}
+
+
+/* ============================================================
+   Body
+   ============================================================ */
+
+.ga-modal-body {
+
+    flex: 1;
+
+    overflow: auto;
+
+    padding: var(--ga-spacing-5);
+
+}
+
+
+/* ============================================================
+   Footer
+   ============================================================ */
+
+.ga-modal-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: var(--ga-spacing-3);
+
+    padding: var(--ga-spacing-4) var(--ga-spacing-5);
+
+    border-top: 1px solid var(--ga-color-border);
+
+}
+
+
+/* ============================================================
+   Actions
+   ============================================================ */
+
+.ga-modal-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--ga-spacing-3);
+
+}
+
+
+/* ============================================================
+   Scrollbar
+   ============================================================ */
+
+.ga-modal-body::-webkit-scrollbar {
+
+    width: 10px;
+
+}
+
+.ga-modal-body::-webkit-scrollbar-thumb {
+
+    background: var(--ga-color-border);
+
+    border-radius: 999px;
+
+}
+
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .ga-modal-overlay {
+
+        padding: var(--ga-spacing-3);
+
+    }
+
+    .ga-modal {
+
+        max-width: none;
+
+        max-height: calc(100vh - 2rem);
+
+    }
+
+    .ga-modal-header {
+
+        min-height: 56px;
+
+        padding: 0 var(--ga-spacing-4);
+
+    }
+
+    .ga-modal-body {
+
+        padding: var(--ga-spacing-4);
+
+    }
+
+    .ga-modal-footer {
+
+        flex-direction: column-reverse;
+
+        align-items: stretch;
+
+    }
+
+    .ga-modal-actions {
+
+        flex-direction: column;
+
+        width: 100%;
+
+    }
+
+    .ga-modal-actions .ga-btn {
+
+        width: 100%;
+
+    }
+
+}

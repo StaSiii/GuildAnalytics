@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+
+<head>
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <title>
+
+        {% block title %}
+            {{ ui.name }}
+        {% endblock %}
+
+    </title>
+
+    <meta
+        name="description"
+        content="Guild Analytics">
+
+    <link
+        rel="icon"
+        href="{{ url_for('static', filename='img/favicon.svg') }}">
+
+    <!-- =======================================================
+         CSS
+         ======================================================= -->
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/reset.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/variables.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/typography.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/layout.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/animations.css') }}">
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='css/foundation/utilities.css') }}">
+
+	<!-- Components -->
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/button.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/card.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/badge.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/avatar.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/divider.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/empty.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/form.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/modal.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/navigation.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/panel.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/spinner.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/table.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/dropdown.css') }}">
+	<link rel="stylesheet" href="{{ url_for('static', filename='css/components/tooltip.css') }}">
+
+
+    {% block page_css %}{% endblock %}
+
+</head>
+
+<body>
+
+    <!-- =======================================================
+         MOBILE OVERLAY
+         ======================================================= -->
+
+    <div
+        class="ga-overlay"
+        data-state="closed"
+        data-action="close-sidebar">
+
+    </div>
+
+    <!-- =======================================================
+         APPLICATION
+         ======================================================= -->
+
+    <div class="ga-layout">
+
+        <!-- ===================================================
+             SIDEBAR
+             =================================================== -->
+
+        <aside
+            class="ga-sidebar"
+            data-state="closed">
+
+            {% include "macros/navigation.html" %}
+
+        </aside>
+
+        <!-- ===================================================
+             MAIN
+             =================================================== -->
+
+        <div class="ga-main">
+
+            <!-- ===============================================
+                 HEADER
+                 =============================================== -->
+
+            <header class="ga-header">
+
+                <div class="ga-header-left">
+
+                    <button
+                        class="ga-btn ga-btn-icon"
+                        data-action="toggle-sidebar"
+                        aria-label="Menu">
+
+                        ☰
+
+                    </button>
+
+                    <div class="ga-header-title">
+
+                        {% block header_title %}
+                            {{ ui.name }}
+                        {% endblock %}
+
+                    </div>
+
+                </div>
+
+                <div class="ga-header-right">
+
+                    {% block header_actions %}
+                    {% endblock %}
+
+                </div>
+
+            </header>
+
+            <!-- ===============================================
+                 CONTENT
+                 =============================================== -->
+
+            <main
+                class="ga-content"
+                data-animate="fade">
+
+                {% block content %}
+                {% endblock %}
+
+            </main>
+
+            <!-- ===============================================
+                 FOOTER
+                 =============================================== -->
+
+            <footer class="ga-footer">
+
+                <div>
+
+                    {{ ui.name }}
+
+                </div>
+
+                <div>
+
+                    v{{ ui.version }}
+
+                </div>
+
+            </footer>
+
+        </div>
+
+    </div>
+
+    <!-- =======================================================
+         JAVASCRIPT
+         ======================================================= -->
+
+    <script
+        src="{{ url_for('static', filename='js/core/app.js') }}"
+        defer>
+    </script>
+
+    {% block page_js %}
+    {% endblock %}
+
+</body>
+
+</html>

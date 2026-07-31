@@ -1,0 +1,339 @@
+/* ============================================================
+   Guild Analytics
+   Form Component
+   ============================================================ */
+
+
+/* ============================================================
+   Form
+   ============================================================ */
+
+.ga-form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--ga-spacing-5);
+
+}
+
+
+/* ============================================================
+   Row
+   ============================================================ */
+
+.ga-form-row {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: var(--ga-spacing-4);
+
+}
+
+
+/* ============================================================
+   Group
+   ============================================================ */
+
+.ga-form-group {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--ga-spacing-2);
+
+    flex: 1;
+
+    min-width: 220px;
+
+}
+
+
+/* ============================================================
+   Label
+   ============================================================ */
+
+.ga-label {
+
+    font-size: .875rem;
+
+    font-weight: 600;
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Input
+   ============================================================ */
+
+.ga-input {
+
+    width: 100%;
+
+    min-height: 42px;
+
+    padding: 0 .875rem;
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    background: var(--ga-color-surface);
+
+    color: var(--ga-color-text);
+
+    font: inherit;
+
+    outline: none;
+
+    transition:
+        border-color .15s ease,
+        background .15s ease,
+        box-shadow .15s ease;
+
+}
+
+.ga-input::placeholder {
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Textarea
+   ============================================================ */
+
+.ga-textarea {
+
+    width: 100%;
+
+    min-height: 120px;
+
+    padding: .75rem .875rem;
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    background: var(--ga-color-surface);
+
+    color: var(--ga-color-text);
+
+    font: inherit;
+
+    resize: vertical;
+
+    outline: none;
+
+    transition:
+        border-color .15s ease,
+        background .15s ease,
+        box-shadow .15s ease;
+
+}
+
+
+/* ============================================================
+   Select
+   ============================================================ */
+
+.ga-select {
+
+    width: 100%;
+
+    min-height: 42px;
+
+    padding: 0 .875rem;
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    background: var(--ga-color-surface);
+
+    color: var(--ga-color-text);
+
+    font: inherit;
+
+    outline: none;
+
+    cursor: pointer;
+
+}
+
+
+/* ============================================================
+   Checkbox
+   ============================================================ */
+
+.ga-checkbox {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: .625rem;
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+.ga-checkbox input {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+/* ============================================================
+   Radio
+   ============================================================ */
+
+.ga-radio {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: .625rem;
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+.ga-radio input {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+/* ============================================================
+   Search
+   ============================================================ */
+
+.ga-search {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+}
+
+.ga-search .ga-input {
+
+    padding-left: 2.75rem;
+
+}
+
+.ga-search-icon {
+
+    position: absolute;
+
+    left: .875rem;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    pointer-events: none;
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Hint
+   ============================================================ */
+
+.ga-form-hint {
+
+    font-size: .8125rem;
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Error
+   ============================================================ */
+
+.ga-form-error {
+
+    font-size: .8125rem;
+
+    color: var(--ga-color-danger);
+
+}
+
+
+/* ============================================================
+   Disabled
+   ============================================================ */
+
+.ga-input:disabled,
+.ga-textarea:disabled,
+.ga-select:disabled {
+
+    opacity: .6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ============================================================
+   Focus
+   ============================================================ */
+
+.ga-input:focus,
+.ga-textarea:focus,
+.ga-select:focus {
+
+    border-color: var(--ga-color-primary);
+
+    box-shadow: 0 0 0 3px var(--ga-color-primary-soft);
+
+}
+
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .ga-form-row {
+
+        flex-direction: column;
+
+    }
+
+    .ga-form-group {
+
+        min-width: auto;
+
+    }
+
+}

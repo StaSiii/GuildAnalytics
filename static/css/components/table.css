@@ -1,0 +1,289 @@
+/* ============================================================
+   Guild Analytics
+   Table Component
+   ============================================================ */
+
+
+/* ============================================================
+   Table Container
+   ============================================================ */
+
+.ga-table-container {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-lg);
+
+    background: var(--ga-color-surface);
+
+}
+
+
+/* ============================================================
+   Table
+   ============================================================ */
+
+.ga-table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    border-spacing: 0;
+
+}
+
+
+/* ============================================================
+   Header
+   ============================================================ */
+
+.ga-table-head {
+
+    background: var(--ga-color-surface-2);
+
+}
+
+.ga-table-head th {
+
+    padding: .875rem 1rem;
+
+    text-align: left;
+
+    font-size: .875rem;
+
+    font-weight: 600;
+
+    color: var(--ga-color-text-muted);
+
+    white-space: nowrap;
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+}
+
+
+/* ============================================================
+   Body
+   ============================================================ */
+
+.ga-table-body tr {
+
+    transition:
+        background .15s ease;
+
+}
+
+.ga-table-body td {
+
+    padding: .875rem 1rem;
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+    vertical-align: middle;
+
+}
+
+.ga-table-body tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+
+/* ============================================================
+   Hover
+   ============================================================ */
+
+.ga-table-body tr:hover {
+
+    background: var(--ga-color-surface-hover);
+
+}
+
+
+/* ============================================================
+   Alignment
+   ============================================================ */
+
+.ga-table-left {
+
+    text-align: left;
+
+}
+
+.ga-table-center {
+
+    text-align: center;
+
+}
+
+.ga-table-right {
+
+    text-align: right;
+
+}
+
+
+/* ============================================================
+   Compact
+   ============================================================ */
+
+.ga-table-compact th,
+.ga-table-compact td {
+
+    padding: .5rem .75rem;
+
+}
+
+
+/* ============================================================
+   Dense
+   ============================================================ */
+
+.ga-table-dense th,
+.ga-table-dense td {
+
+    padding: .35rem .5rem;
+
+}
+
+
+/* ============================================================
+   Toolbar
+   ============================================================ */
+
+.ga-table-toolbar {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--ga-spacing-4);
+
+    margin-bottom: var(--ga-spacing-5);
+
+    flex-wrap: wrap;
+
+}
+
+
+/* ============================================================
+   Actions
+   ============================================================ */
+
+.ga-table-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--ga-spacing-2);
+
+}
+
+
+/* ============================================================
+   Footer
+   ============================================================ */
+
+.ga-table-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--ga-spacing-4);
+
+    padding: 1rem;
+
+    border-top: 1px solid var(--ga-color-border);
+
+    background: var(--ga-color-surface-2);
+
+}
+
+
+/* ============================================================
+   Empty State
+   ============================================================ */
+
+.ga-table-empty {
+
+    padding: 3rem;
+
+    text-align: center;
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Loading
+   ============================================================ */
+
+.ga-table-loading {
+
+    padding: 3rem;
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+
+/* ============================================================
+   Selected Row
+   ============================================================ */
+
+.ga-table-row-selected {
+
+    background: var(--ga-color-primary-soft);
+
+}
+
+
+/* ============================================================
+   Clickable
+   ============================================================ */
+
+.ga-table-row-clickable {
+
+    cursor: pointer;
+
+}
+
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .ga-table-toolbar {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .ga-table-footer {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+}

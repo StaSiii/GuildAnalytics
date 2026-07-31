@@ -1,0 +1,17 @@
+/* ============================================================
+   Spinner
+   ============================================================ */
+
+.ga-spinner {
+
+    width: 22px;
+
+    height: 22px;
+
+    border-radius: 50%;
+
+    border: 2px solid var(--ga-color-border);
+
+    border-top-color: var(--ga-color-primary);
+
+}

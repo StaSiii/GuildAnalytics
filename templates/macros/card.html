@@ -1,0 +1,19 @@
+{% macro card(title) %}
+
+<div class="ga-card">
+
+    <div class="ga-card-header">
+
+        {{ title }}
+
+    </div>
+
+    <div class="ga-card-body">
+
+        {{ caller() }}
+
+    </div>
+
+</div>
+
+{% endmacro %}

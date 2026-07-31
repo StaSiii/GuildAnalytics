@@ -1,0 +1,274 @@
+/* ============================================================
+   Guild Analytics
+   Dropdown Component
+   ============================================================ */
+
+
+/* ============================================================
+   Dropdown
+   ============================================================ */
+
+.ga-dropdown {
+
+    position: relative;
+
+    display: inline-flex;
+
+    flex-direction: column;
+
+}
+
+
+/* ============================================================
+   Toggle
+   ============================================================ */
+
+.ga-dropdown-toggle {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: var(--ga-spacing-3);
+
+    width: 100%;
+
+    min-height: 40px;
+
+}
+
+
+/* ============================================================
+   Arrow
+   ============================================================ */
+
+.ga-dropdown-arrow {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 16px;
+
+    height: 16px;
+
+    flex-shrink: 0;
+
+    color: inherit;
+
+}
+
+
+.ga-dropdown-arrow svg {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+
+/* ============================================================
+   Menu
+   ============================================================ */
+
+.ga-dropdown-menu {
+
+    position: absolute;
+
+    top: calc(100% + .5rem);
+
+    left: 0;
+
+    min-width: 220px;
+
+    padding: .5rem;
+
+    background: var(--ga-color-surface);
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    box-shadow: var(--ga-shadow-lg);
+
+    z-index: 100;
+
+}
+
+
+/* ============================================================
+   Alignment
+   ============================================================ */
+
+.ga-dropdown-right .ga-dropdown-menu {
+
+    left: auto;
+
+    right: 0;
+
+}
+
+
+.ga-dropdown-center .ga-dropdown-menu {
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+}
+
+
+/* ============================================================
+   Item
+   ============================================================ */
+
+.ga-dropdown-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--ga-spacing-3);
+
+    width: 100%;
+
+    min-height: 38px;
+
+    padding: 0 var(--ga-spacing-3);
+
+    border-radius: var(--ga-radius-sm);
+
+    color: inherit;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    user-select: none;
+
+}
+
+
+/* ============================================================
+   Icon
+   ============================================================ */
+
+.ga-dropdown-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 18px;
+
+    height: 18px;
+
+    flex-shrink: 0;
+
+}
+
+
+.ga-dropdown-icon svg {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+
+/* ============================================================
+   Label
+   ============================================================ */
+
+.ga-dropdown-label {
+
+    flex: 1;
+
+}
+
+
+/* ============================================================
+   Divider
+   ============================================================ */
+
+.ga-dropdown-divider {
+
+    height: 1px;
+
+    margin: .5rem 0;
+
+    background: var(--ga-color-border);
+
+}
+
+
+/* ============================================================
+   Header
+   ============================================================ */
+
+.ga-dropdown-header {
+
+    padding: .5rem .75rem;
+
+    font-size: .75rem;
+
+    font-weight: 600;
+
+    color: var(--ga-color-text-muted);
+
+    text-transform: uppercase;
+
+    letter-spacing: .04em;
+
+}
+
+
+/* ============================================================
+   Footer
+   ============================================================ */
+
+.ga-dropdown-footer {
+
+    padding-top: .5rem;
+
+    margin-top: .5rem;
+
+    border-top: 1px solid var(--ga-color-border);
+
+}
+
+
+/* ============================================================
+   Disabled
+   ============================================================ */
+
+.ga-dropdown-item[aria-disabled="true"] {
+
+    opacity: .5;
+
+    pointer-events: none;
+
+}
+
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .ga-dropdown-menu {
+
+        min-width: 100%;
+
+    }
+
+}

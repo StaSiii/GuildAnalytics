@@ -1,0 +1,255 @@
+/* ============================================================
+   Guild Analytics
+   Navigation Component
+   ============================================================ */
+
+
+/* ============================================================
+   Sidebar
+   ============================================================ */
+
+.ga-sidebar {
+
+    display: flex;
+
+    flex-direction: column;
+
+    width: 280px;
+
+    height: 100%;
+
+    background: var(--ga-color-surface);
+
+    border-right: 1px solid var(--ga-color-border);
+
+}
+
+
+/* ============================================================
+   Brand
+   ============================================================ */
+
+.ga-sidebar-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    min-height: 72px;
+
+    padding: 0 var(--ga-spacing-5);
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+}
+
+
+.ga-sidebar-brand-link {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--ga-spacing-4);
+
+    width: 100%;
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+
+.ga-sidebar-brand-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    color: var(--ga-color-primary);
+
+}
+
+
+.ga-sidebar-brand-logo svg {
+
+    width: 100%;
+
+    height: 100%;
+
+}
+
+
+.ga-sidebar-brand-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+
+}
+
+
+.ga-sidebar-brand-name {
+
+    font-size: 1rem;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+}
+
+
+.ga-sidebar-brand-version {
+
+    font-size: .75rem;
+
+    color: var(--ga-color-text-muted);
+
+}
+
+
+/* ============================================================
+   Navigation
+   ============================================================ */
+
+.ga-sidebar-nav {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: var(--ga-spacing-1);
+
+    padding: var(--ga-spacing-4);
+
+    flex: 1;
+
+}
+
+
+/* ============================================================
+   Item
+   ============================================================ */
+
+.ga-sidebar-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--ga-spacing-3);
+
+    min-height: 44px;
+
+    padding: 0 var(--ga-spacing-3);
+
+    border-radius: var(--ga-radius-md);
+
+    color: var(--ga-color-text);
+
+    text-decoration: none;
+
+    user-select: none;
+
+}
+
+
+.ga-sidebar-item-icon {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 20px;
+
+    height: 20px;
+
+    flex-shrink: 0;
+
+    color: inherit;
+
+}
+
+
+.ga-sidebar-item-icon svg {
+
+    width: 20px;
+
+    height: 20px;
+
+}
+
+
+.ga-sidebar-item-label {
+
+    flex: 1;
+
+    font-size: .9375rem;
+
+    font-weight: 500;
+
+}
+
+
+/* ============================================================
+   Active
+   ============================================================ */
+
+.ga-sidebar-item[data-state="active"] {
+
+    background: var(--ga-color-primary-soft);
+
+    color: var(--ga-color-primary);
+
+}
+
+
+/* ============================================================
+   Footer
+   ============================================================ */
+
+.ga-sidebar-footer {
+
+    padding: var(--ga-spacing-5);
+
+    border-top: 1px solid var(--ga-color-border);
+
+}
+
+
+.ga-sidebar-footer-text {
+
+    font-size: .75rem;
+
+    color: var(--ga-color-text-muted);
+
+    text-align: center;
+
+}
+
+
+/* ============================================================
+   Mobile
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+    .ga-sidebar {
+
+        width: 260px;
+
+    }
+
+}

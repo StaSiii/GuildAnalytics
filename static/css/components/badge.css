@@ -1,0 +1,53 @@
+/* ============================================================
+   Badge
+   ============================================================ */
+
+.ga-badge {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: .2rem .65rem;
+
+    border-radius: 999px;
+
+    font-size: .75rem;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+
+}
+
+.ga-badge-success {
+
+    background: var(--ga-color-success);
+
+    color: #fff;
+
+}
+
+.ga-badge-warning {
+
+    background: var(--ga-color-warning);
+
+    color: #111;
+
+}
+
+.ga-badge-danger {
+
+    background: var(--ga-color-danger);
+
+    color: #fff;
+
+}
+
+.ga-badge-neutral {
+
+    background: var(--ga-color-surface-2);
+
+}

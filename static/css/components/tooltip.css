@@ -1,0 +1,199 @@
+/* ============================================================
+   Guild Analytics
+   Tooltip Component
+   ============================================================ */
+
+
+/* ============================================================
+   Tooltip
+   ============================================================ */
+
+.ga-tooltip {
+
+    position: relative;
+
+    display: inline-flex;
+
+}
+
+
+/* ============================================================
+   Content
+   ============================================================ */
+
+.ga-tooltip-content {
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: calc(100% + .75rem);
+
+    transform: translateX(-50%);
+
+    min-width: 140px;
+
+    max-width: 280px;
+
+    padding: .625rem .875rem;
+
+    border: 1px solid var(--ga-color-border);
+
+    border-radius: var(--ga-radius-md);
+
+    background: var(--ga-color-surface);
+
+    color: var(--ga-color-text);
+
+    font-size: .8125rem;
+
+    line-height: 1.45;
+
+    text-align: center;
+
+    white-space: normal;
+
+    box-shadow: var(--ga-shadow-lg);
+
+    z-index: 500;
+
+}
+
+
+/* ============================================================
+   Arrow
+   ============================================================ */
+
+.ga-tooltip-arrow {
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 100%;
+
+    width: 10px;
+
+    height: 10px;
+
+    margin-left: -5px;
+
+    background: var(--ga-color-surface);
+
+    border-right: 1px solid var(--ga-color-border);
+
+    border-bottom: 1px solid var(--ga-color-border);
+
+    transform: rotate(45deg);
+
+}
+
+
+/* ============================================================
+   Placement
+   ============================================================ */
+
+.ga-tooltip-top .ga-tooltip-content {
+
+    bottom: calc(100% + .75rem);
+
+    top: auto;
+
+}
+
+.ga-tooltip-bottom .ga-tooltip-content {
+
+    top: calc(100% + .75rem);
+
+    bottom: auto;
+
+}
+
+.ga-tooltip-bottom .ga-tooltip-arrow {
+
+    top: auto;
+
+    bottom: 100%;
+
+    border-right: none;
+
+    border-bottom: none;
+
+    border-left: 1px solid var(--ga-color-border);
+
+    border-top: 1px solid var(--ga-color-border);
+
+}
+
+.ga-tooltip-left .ga-tooltip-content {
+
+    left: auto;
+
+    right: calc(100% + .75rem);
+
+    top: 50%;
+
+    bottom: auto;
+
+    transform: translateY(-50%);
+
+}
+
+.ga-tooltip-right .ga-tooltip-content {
+
+    left: calc(100% + .75rem);
+
+    right: auto;
+
+    top: 50%;
+
+    bottom: auto;
+
+    transform: translateY(-50%);
+
+}
+
+
+/* ============================================================
+   Width
+   ============================================================ */
+
+.ga-tooltip-small .ga-tooltip-content {
+
+    min-width: 100px;
+
+}
+
+.ga-tooltip-large .ga-tooltip-content {
+
+    max-width: 360px;
+
+}
+
+
+/* ============================================================
+   State
+   ============================================================ */
+
+.ga-tooltip-content[hidden] {
+
+    display: none;
+
+}
+
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .ga-tooltip-content {
+
+        max-width: 220px;
+
+        font-size: .75rem;
+
+    }
+
+}

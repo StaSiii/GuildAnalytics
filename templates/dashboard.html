@@ -1,0 +1,228 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+Dashboard · {{ ui.name }}
+{% endblock %}
+
+
+{% block page_css %}
+
+<link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='css/pages/dashboard.css') }}">
+
+{% endblock %}
+
+
+{% block header_title %}
+Dashboard
+{% endblock %}
+
+
+{% block content %}
+
+<section
+    class="ga-dashboard"
+    data-animate="fade">
+
+    <!-- =====================================================
+         Statistics
+         ===================================================== -->
+
+    <div class="ga-dashboard-stats">
+
+        <div
+            class="ga-card"
+            data-hover="lift"
+            data-animate="stagger">
+
+            <div class="ga-card-header">
+
+                Członkowie
+
+            </div>
+
+            <div class="ga-card-body">
+
+                —
+
+            </div>
+
+        </div>
+
+        <div
+            class="ga-card"
+            data-hover="lift"
+            data-animate="stagger">
+
+            <div class="ga-card-header">
+
+                Ostatni raport
+
+            </div>
+
+            <div class="ga-card-body">
+
+                —
+
+            </div>
+
+        </div>
+
+        <div
+            class="ga-card"
+            data-hover="lift"
+            data-animate="stagger">
+
+            <div class="ga-card-header">
+
+                Raportów
+
+            </div>
+
+            <div class="ga-card-body">
+
+                —
+
+            </div>
+
+        </div>
+
+        <div
+            class="ga-card"
+            data-hover="lift"
+            data-animate="stagger">
+
+            <div class="ga-card-header">
+
+                Aktywność
+
+            </div>
+
+            <div class="ga-card-body">
+
+                —
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         Guild
+         ===================================================== -->
+
+    <section class="ga-dashboard-section">
+
+        <div
+            class="ga-card"
+            data-hover="lift">
+
+            <div class="ga-card-header">
+
+                Informacje o gildii
+
+            </div>
+
+            <div class="ga-card-body">
+
+                <p>
+                    Dane zostaną wyświetlone po załadowaniu pierwszego raportu.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         Activity
+         ===================================================== -->
+
+    <section class="ga-dashboard-section">
+
+        <div
+            class="ga-card"
+            data-hover="lift">
+
+            <div class="ga-card-header">
+
+                Ostatnia aktywność
+
+            </div>
+
+            <div class="ga-card-body">
+
+                <p>
+
+                    Brak danych.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         Quick Actions
+         ===================================================== -->
+
+    <section class="ga-dashboard-section">
+
+        <div
+            class="ga-card"
+            data-hover="lift">
+
+            <div class="ga-card-header">
+
+                Szybkie akcje
+
+            </div>
+
+            <div class="ga-card-body">
+
+                <div class="ga-dashboard-actions">
+
+                    <button
+                        class="ga-btn ga-btn-primary"
+                        data-action="refresh-reports">
+
+                        Odśwież raporty
+
+                    </button>
+
+                    <button
+                        class="ga-btn"
+                        data-action="open-members">
+
+                        Członkowie
+
+                    </button>
+
+                    <button
+                        class="ga-btn"
+                        data-action="open-statistics">
+
+                        Statystyki
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</section>
+
+{% endblock %}

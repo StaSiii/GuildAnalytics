@@ -1,0 +1,23 @@
+/* ============================================================
+   Empty
+   ============================================================ */
+
+.ga-empty {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: var(--ga-spacing-3);
+
+    min-height: 180px;
+
+    text-align: center;
+
+    color: var(--ga-color-text-muted);
+
+}
